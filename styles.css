@@ -1,0 +1,76 @@
+
+.logo {
+    width: 30%;
+    display: block;
+    margin: auto
+}
+
+.buscador{
+    text-align: center;
+}
+
+
+
+.input:hover{
+    box-shadow: 0px 10px 5px rgba(69, 79, 67, 0.28);
+}
+.input{
+    box-sizing: border-box;
+    font-size: 22px;
+    padding-left: 45px;
+    padding-right: 45px;
+    width: 40%;
+    display: block;
+    margin: auto;
+    height: 40px;
+    border-radius: 100px;
+}
+
+.lupa{
+    font-size: 28px;
+    position:absolute;
+    left: 31%;
+    top: 38%;
+}
+
+.microfono{
+    font-size: 28px;
+    position:absolute;
+    right: 27%;
+    top: 38%;
+}
+
+.boton{
+    position:fixed;
+    left: 33%;
+    top: 50%;
+    font-size: 12px;
+    width: 12%;
+    height: 30px;
+    border-radius: 5px; 
+    border: none;
+    cursor: pointer;
+    
+}
+
+.boton2{
+    position:fixed;
+    left: 54%;
+    top: 50%;
+    font-size: 12px;
+    width: 12%;
+    height: 30px;
+    border-radius: 5px; 
+    border: 1px solid gray;
+    border: none;
+    cursor: pointer;
+    
+}
+
+.boton:hover{
+    box-shadow: 0px 4px 8px rgba(0,0,0,0.3);
+}
+
+.boton2:hover{
+    box-shadow: 0px 4px 8px rgba(0,0,0,0.3);
+}
